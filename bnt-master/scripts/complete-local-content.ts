@@ -12,7 +12,7 @@ try {
  const contact = (await payload.find({ collection: 'pages', where: { slug: { equals: 'kontakt' } }, limit: 1 })).docs[0]
  if (contact && !contact.layout?.some(b => b.blockType === 'consentMap')) await payload.update({ collection: 'pages', id: contact.id, data: { layout: [...(contact.layout ?? []), { blockType: 'consentMap', embed: map.embed, header: heading('Obszar działania'), consentLabel: 'Otwórz ustawienia zgody, aby wyświetlić mapę', mapLabel: 'Obszar działania BNT Budownictwo — Wrocław' }, { blockType: 'featureGrid', header: heading('Najczęstsze pytania'), items: [{ heading: 'Konkretne zapytanie', text: 'Napisz, jaki zakres prac Cię interesuje, na jakim etapie jest inwestycja i gdzie jest realizowana.' }, { heading: 'Zakres dopasowany do projektu', text: 'Zakres wsparcia omawiamy w odniesieniu do dokumentacji, etapu realizacji i potrzeb inwestora.' }, { heading: 'Wrocław i Dolny Śląsk', text: 'Usługi kierujemy do inwestorów realizujących projekty we Wrocławiu i na terenie województwa dolnośląskiego.' }] }] }, context })
  const home = (await payload.find({ collection: 'pages', where: { slug: { equals: 'start' } }, limit: 1 })).docs[0]
- const projects = await payload.find({ collection: 'projects', where: { featured: { equals: true } }, sort: 'sortOrder', limit: 4 })
+ const projects = await payload.find({ collection: 'projects', where: { featured: { equals: true } }, sort: 'sortOrder', limit: 3 })
  if (home?.layout) {
   const list = home.layout.find(b => b.blockType === 'entryList' && b.entryCollection === 'projects')
   if (list?.blockType === 'entryList' && !list.entries?.length && projects.docs.length) {

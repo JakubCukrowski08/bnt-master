@@ -69,7 +69,6 @@ try {
   const layout: Page['layout'] = [ { blockType: 'hero', variant: 'split', header: heading(doc.title, doc.shortDesc ?? undefined), media: cover, settings: { background: 'inverted' } } ]
   if (doc.fullDesc) layout.push({ blockType: 'richText', header: heading('O inwestycji'), content: rich([doc.fullDesc]) })
   if (data.stats?.length) layout.push({ blockType: 'stats', variant: 'row', items: data.stats.map(s => ({ heading: s.label, value: String(s.value) })) })
-  if (data.features?.length) layout.push({ blockType: 'featureGrid', header: heading('Zakres i parametry'), items: data.features.map(text => ({ heading: text })), variant: 'list' })
   if (gallery.length) layout.push({ blockType: 'gallery', items: gallery, variant: 'grid', columns: 'three' })
   if (apply) await payload.update({ collection: 'projects', id: doc.id, locale: 'pl', fallbackLocale: false, data: { layout, media: cover, aiSummary: doc.shortDesc }, context })
  }

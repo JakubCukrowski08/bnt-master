@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="280" viewBox="0 0 420 280" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- Small elevation with roof, windows and dimension ticks. -->
+  <g transform="translate(28 36)">
+    <path d="M0 39 36 10 72 39M9 33V86H63V33M0 87H74M30 86V62H43V86M19 43H30V54H19ZM44 43H55V54H44Z"/>
+    <path d="M-7 99H79M-7 94V104M79 94V104M-10 102-4 96M76 102 82 96M87 10V87M82 10H92M82 87H92"/>
+    <path d="M36 0V94" stroke-dasharray="5 5"/>
+  </g>
+  <!-- Fragment of a floor plan: walls, door swing and a stair run. -->
+  <g transform="translate(176 133)">
+    <path d="M0 0H93V86H0ZM4 4H89V82H4ZM43 4V28M43 52V82M4 43H25M49 43H89M43 52H66M43 52A23 23 0 0 0 66 29M66 29V52"/>
+    <path d="M63 61H85M63 66H85M63 71H85M63 76H85M64 59V78M84 59V78M17 0V4M30 0V4M0 16H4M0 29H4"/>
+    <path d="M-12 0V86M-17 0H-7M-17 86H-7M0 100H93M0 95V105M93 95V105"/>
+  </g>
+  <!-- Survey cross and a minimal facade study. -->
+  <g transform="translate(332 30)">
+    <path d="M0 0V21M-10 10H10M-3 7H3V13H-3ZM-8 59H47V117H-8ZM-3 64H6V74H-3ZM15 64H24V74H15ZM33 64H42V74H33ZM-3 84H6V94H-3ZM15 84H24V94H15ZM33 84H42V94H33ZM15 104H24V117M-14 118H53"/>
+    <path d="M-15 47H54M-15 42V52M54 42V52M19-4V125" stroke-dasharray="4 5"/>
+  </g>
+  <path d="M55 229H77M66 218V240M344 224H366M355 213V235"/>
+</svg>

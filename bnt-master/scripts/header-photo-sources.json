@@ -1,0 +1,102 @@
+[
+  {
+    "file": "public/images/headers/architecture.jpg",
+    "author": "Valentin Lacoste",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/modern-geometric-building-under-a-clear-blue-sky-EsV8iKoCF8I"
+  },
+  {
+    "file": "public/images/headers/construction.jpg",
+    "author": "Steffen Lemmerzahl",
+    "license": "Unsplash License",
+    "source": "https://unsplash.com/photos/a-construction-site-with-cranes-and-a-building-under-construction-jmWFNK7ZvbY"
+  },
+  {
+    "name": "contact",
+    "file": "public/images/headers/contact.jpg",
+    "source": "https://unsplash.com/photos/lPUalY6OKDU",
+    "author": "Fiqih Alfarish",
+    "alt": "Rozmowa nad dokumentacją budowlaną",
+    "license": "Unsplash License"
+  },
+  {
+    "name": "services",
+    "file": "public/images/headers/services.jpg",
+    "source": "https://unsplash.com/photos/fNxmdlYHRm8",
+    "author": "Marina Zvada",
+    "alt": "Dokumentacja i plany architektoniczne",
+    "license": "Unsplash License"
+  },
+  {
+    "name": "supervision",
+    "file": "public/images/headers/supervision.jpg",
+    "source": "https://unsplash.com/photos/qjxlAZYkGpU",
+    "author": "RONNAKORN TRIRAGANON",
+    "alt": "Inżynierowie omawiający prace budowlane",
+    "license": "Unsplash License"
+  },
+  {
+    "name": "inspection",
+    "file": "public/images/headers/inspection.jpg",
+    "source": "https://www.pexels.com/photo/a-construction-worker-looking-at-a-wall-8961700/",
+    "author": "Mikael Blomkvist",
+    "alt": "Kontrola ściany na budowie",
+    "license": "Pexels License"
+  },
+  {
+    "name": "investor",
+    "file": "public/images/headers/investor.jpg",
+    "source": "https://www.pexels.com/photo/architects-reviewing-construction-blueprints-outdoors-29299826/",
+    "author": "Maren Ferraro",
+    "alt": "Przegląd planów inwestycji na budowie",
+    "license": "Pexels License"
+  },
+  {
+    "name": "management",
+    "file": "public/images/headers/management.jpg",
+    "source": "https://www.pexels.com/photo/construction-site-meeting-with-engineers-in-hard-hats-38763816/",
+    "author": "Envision Bharadwaj & Co LLP",
+    "alt": "Spotkanie zespołu na placu budowy",
+    "license": "Pexels License"
+  },
+  {
+    "name": "engineering",
+    "file": "public/images/headers/engineering.jpg",
+    "source": "https://unsplash.com/photos/dSjrv4w1g1Q",
+    "author": "Toni Reed",
+    "alt": "Konstrukcja zbrojeniowa na placu budowy",
+    "license": "Unsplash License"
+  },
+  {
+    "name": "contact-formal",
+    "file": "public/images/headers/contact-formal.jpg",
+    "source": "https://www.pexels.com/photo/two-men-holding-papers-while-discussing-8355404/",
+    "author": "Henri Mathieu-Saint-Laurent",
+    "alt": "Rozmowa nad dokumentami",
+    "license": "Pexels License"
+  },
+  {
+    "name": "management-formal",
+    "file": "public/images/headers/management-formal.jpg",
+    "source": "https://www.pexels.com/photo/man-in-black-and-white-plaid-button-up-shirt-wearing-white-hard-hat-6474492/",
+    "author": "Tima Miroshnichenko",
+    "alt": "Inżynier analizujący plany na budowie",
+    "license": "Pexels License"
+  },
+  {
+    "name": "supervision-formal",
+    "file": "public/images/headers/supervision-formal.jpg",
+    "source": "https://www.pexels.com/photo/construction-workers-standing-at-a-balcony-8961152/",
+    "author": "Mikael Blomkvist",
+    "alt": "Kontrola budowy na balkonie",
+    "license": "Pexels License"
+  },
+  {
+    "name": "investor-formal",
+    "file": "public/images/headers/investor-formal.jpg",
+    "source": "https://www.pexels.com/photo/businessmen-in-a-meeting-6814344/",
+    "author": "cottonbro studio",
+    "alt": "Zespół omawiający projekt podczas spotkania",
+    "license": "Pexels License"
+  }
+]

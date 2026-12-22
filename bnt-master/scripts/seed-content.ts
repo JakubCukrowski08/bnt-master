@@ -40,7 +40,7 @@ try {
    entries('services', 5, head(0)),
    { blockType: 'featureGrid', header: head(1), variant: 'cards', columns: 'four', settings: { background: 'muted' }, items: featureRows.map(i => ({ heading: i.title, text: i.desc })) },
    { blockType: 'steps', header: head(2), variant: 'timeline', settings: { anchor: 'proces' }, items: steps.map(i => ({ heading: i.title, text: i.desc })), links: [pageLink('Omów zakres współpracy', 'kontakt')] },
-   entries('projects', 4, head(3)),
+   { ...entries('projects', 3, head(3)), links: [pageLink('Zobacz wszystkie realizacje', 'realizacje')] },
    { blockType: 'faq', header: head(4), items: faq },
    { blockType: 'richText', header: heading('Nadzór inwestorski we Wrocławiu i na Dolnym Śląsku'), content: rich(home.paragraphs), settings: { background: 'muted' } },
    { blockType: 'cta', header: head(5), settings: { background: 'inverted' }, links: [pageLink('Porozmawiajmy o projekcie', 'kontakt')] },

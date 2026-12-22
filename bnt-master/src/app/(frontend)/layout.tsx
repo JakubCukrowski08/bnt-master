@@ -1,13 +1,15 @@
 import type { Metadata } from 'next'
 
 import { buildIconsMetadata } from '@intecion/ipal-kit'
-import { AlternateLinksProvider, CookieBanner } from '@intecion/ipal-kit/client'
+import { AlternateLinksProvider, CookieBanner, CookieButton } from '@intecion/ipal-kit/client'
 import { SiteProviders } from '@intecion/ipal-kit/rsc'
 import { Space_Grotesk, Inter } from 'next/font/google'
 import { notFound } from 'next/navigation'
 
 import { Footer } from '@/components/layout/Footer'
 import { Header } from '@/components/layout/Header'
+import { PageMotion } from '@/components/PageMotion'
+import { StepProgress } from '@/components/StepProgress'
 import { getConfiguredLocales, getSettings, getSiteShell } from '@/lib/content'
 import { getCompany, getFooter, getHeader } from '@/lib/globals'
 
@@ -44,6 +46,7 @@ export default async function LocaleLayout({ children }: Props) {
       <body className="flex min-h-screen flex-col bg-bg font-body text-fg antialiased">
         <SiteProviders
           banner={<CookieBanner controls="switch" equalChoice settings="detailed" />}
+          cookieButton={<CookieButton avoid={false} />}
           lightbox
           logEndpoint="/api/ipal/consent"
           shell={shell}
@@ -52,6 +55,8 @@ export default async function LocaleLayout({ children }: Props) {
           <AlternateLinksProvider>
             <Header header={header} locale={locale} settings={settings} />
             <main className="flex-1" id="main">{children}</main>
+            <PageMotion />
+            <StepProgress />
             <Footer company={company} footer={footer} locale={locale} />
           </AlternateLinksProvider>
         </SiteProviders>

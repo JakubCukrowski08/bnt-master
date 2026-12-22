@@ -23,7 +23,7 @@ config.email = () => ({ name: 'local-test-capture', defaultFromAddress: 'test@ex
 const payload = await getPayload({ config })
 const context = { ipalMigration: true, ipalSkipIndexNow: true, disableRevalidate: true }
 try {
- for (const [collection, count] of [['services', 5], ['projects', 14]] as const) {
+ for (const [collection, count] of [['services', 5], ['projects', 15]] as const) {
   const entries = await payload.find({ collection, locale: 'pl', limit: 100, depth: 0 })
   assert.equal(entries.totalDocs, count)
   assert(entries.docs.every(doc => doc.slug && doc.layout?.length && (collection === 'services' || doc.media)))

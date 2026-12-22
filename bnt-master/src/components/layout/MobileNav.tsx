@@ -14,7 +14,7 @@ export function MobileNav({ items, menuLabel }: { items: NavItem[]; menuLabel: s
     return () => window.removeEventListener('keydown', onKey)
   }, [open])
   return (
-    <div className="md:hidden">
+    <div className="lg:hidden">
       <button
         aria-controls="mobile-nav"
         aria-expanded={open}

@@ -53,3 +53,13 @@ This project is built on `@intecion/ipal-kit` (a Payload CMS 3 plugin). Before y
 - Panel tested against a disposable database: first-user registration, enforced TOTP setup, editing page title/block heading, company/header/footer/cookie globals, SEO title, form label and media alt. Temporary account/session/database removed. Main database has no test account.
 - Added a generated PostgreSQL baseline in its separate directory; not applied to a live PostgreSQL server. Production configuration, legal text and first real administrator are owner deployment inputs. No deployment performed.
 - Dependency audit: 0 high/critical, 6 moderate transitive findings. Do not force incompatible dependency upgrades.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
